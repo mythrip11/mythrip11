@@ -29,6 +29,17 @@ My work spans cloud data warehousing, ETL/ELT with PySpark, dbt, and Airflow, au
 
 ## 🛠 Tech Stack & Certifications:
 
+### 🏗️ Data Engineering
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B.svg?style=for-the-badge&logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE.svg?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865.svg?style=for-the-badge&logo=microsoft&logoColor=white)
+
 ### 🤖 AI, Gen AI & Machine Learning
 
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-FF6B6B.svg?style=for-the-badge&logo=openai&logoColor=white)
@@ -39,6 +50,10 @@ My work spans cloud data warehousing, ETL/ELT with PySpark, dbt, and Airflow, au
 ![Claude API](https://img.shields.io/badge/Claude%20API-D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2.svg?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FC521F.svg?style=for-the-badge&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white)
 
 ### 📊 Programming & BI Analytics
 
@@ -61,6 +76,8 @@ My work spans cloud data warehousing, ETL/ELT with PySpark, dbt, and Airflow, au
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927.svg?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ⚙️ Agile Frameworks & Tools
 
