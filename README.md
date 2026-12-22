@@ -1,24 +1,23 @@
 # 👋 About Me:
 
-Hi, I'm **Mythri**, a Data and Business Analyst with 4+ years of experience turning complex business questions into measurable KPIs, predictive models, and executive-ready dashboards. 
+Hi, I'm **Mythri**, a Data Engineer with 4+ years of experience across data engineering, analytics, and business systems. I build reliable, cost-efficient pipelines that turn data from legacy and source systems into trusted, analytics-ready models and dashboards.
 
-My expertise combines traditional business intelligence with cutting-edge AI engineering. I specialize in designing autonomous RAG systems, building agentic AI workflows, engineering optimized multi-cloud ETL pipelines, and delivering executive-ready data products.
+My work spans cloud data warehousing, ETL/ELT with PySpark, dbt, and Airflow, automated data quality testing, and performance tuning. I also apply machine learning and Gen AI, including RAG and agentic workflows, to practical data problems.
 
 ---
 
 ### 💼 Experience:
-- **AI Data Systems Analyst** at Cloud Odyssey: Deployed Einstein AI and Agentforce automations, boosted model accuracy by 20%, and automated workflows to cut operational costs by up to 25%.
-- **AI Data Analyst Intern** at InfoSoftSol: Built 10+ predictive dashboards via Power BI, Tableau, and R Shiny, slashing report refresh times by 40% with AI-optimized SQL pipelines.
-- **Risk Information Systems Specialist** at Udbhata Technologies: Managed Agile sprint backlogs in Jira, mapped As-Is/To-Be workflows in Visio, and automated financial workflows to reduce turnaround times by 15%.
-- **Business & Marketing Analyst** at Prominent Overseas Careers: Built A/B testing frameworks and multi-channel Tableau marketing dashboards, driving a 12% increase in lead conversions.
+- **Data Engineer** at Comerica Bank: Migrated 300+ tables (~4 TB) from 7 legacy banking systems into Redshift, cut nightly batch runtime by 45%, and added 500+ data tests that reduced anomalies by 37%.
+- **Data Engineer Intern** at DISH Network: Rebuilt billing and subscriber pipelines to cut report refresh time by 40%, improved budget forecast accuracy by 18%, and reduced reporting errors by 35%.
+- **Data & Business Systems Analyst** at Accenture: Automated manual reporting to save 8+ hours a week, raised lead conversions by 12%, and ran UAT across 4 production releases with a 98% first-pass rate.
 
 ---
 
 ### 💖 What I Love:
-🤖 **Agentic AI & LLMs** (Multi-Step Tool-Use, Workflow Automation, RAG) [1]  
-📊 **Interactive Data Storytelling** (Executive-Ready Dashboards & Templates) [1]  
-🔍 **Predictive Modeling & Advanced Analytics** (Time-series forecasting, ML classification) [1]  
-📈 **Agile Data Governance** (Requirement elicitation, pipeline optimization, structured schema validation) [1]  
+🏗️ **Data Engineering & Pipelines** (ETL/ELT, cloud warehousing, orchestration, data modeling)  
+⚡ **Performance & Reliability** (Query tuning, cost optimization, data quality testing, monitoring)  
+🤖 **Agentic AI & LLMs** (RAG, multi-step tool use, workflow automation)  
+📊 **Analytics & Predictive Modeling** (Dashboards, time-series forecasting, ML classification)
 
 ---
 
