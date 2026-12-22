@@ -94,3 +94,9 @@ My work spans cloud data warehousing, ETL/ELT with PySpark, dbt, and Airflow, au
 - **Tech Stack:** Python, Claude API, LlamaIndex, ChromaDB, Pydantic, Streamlit, Docker
 - Built a hybrid RAG + agentic AI system where an autonomous Claude-based agent investigates insurance claims for fraud. 
 - Integrates multi-step tool-use for policy retrieval, cross-claim matching, and outputs schema-validated, confidence-scored risk assessments via a live Dockerized Streamlit UI.
+
+### 🤖 [AI Agent Portfolio: 9 n8n Workflows with Claude](https://github.com/mythrip11/ai-agent-portfolio) ([Live 🌐](https://mythri-ai-agents.streamlit.app/))
+- **Tech Stack:** n8n, Claude, LangChain, Gmail OAuth2, Docker, Streamlit
+- Built and tested 9 AI agents across healthcare, transportation, and construction use cases.
+- Claude makes structured decisions that route each case to a Gmail alert, mock action, or log, with a manual-review fallback for malformed replies.
+  
